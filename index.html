@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mosa fabrique et pose des pavés décoratifs au Sénégal. Demandez votre devis rapidement sur WhatsApp.">
+  <title>Mosa — Pavés & Pose Artisanale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#accueil">MOSA <small>Pavés & pose artisanale</small></a>
+    <nav class="navlinks" aria-label="Navigation principale">
+      <a href="#modeles">Modèles & tarifs</a><a href="#realisations">Photos</a><a href="#devis">Devis rapide</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+221773024530">77 302 45 30</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="accueil">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Atelier local • Direct producteur</span>
+        <h1>Des pavés solides et esthétiques pour vos cours et allées.</h1>
+        <p>Mosa fabrique et pose vos pavés avec soin, à prix direct. Deux modèles au choix, disponibles en fourniture seule ou avec pose.</p>
+        <div class="actions">
+          <a class="btn" href="#devis">Calculer un devis</a>
+          <a class="btn light" href="tel:+221773024530">Appeler le 77 302 45 30</a>
+        </div>
+        <div class="price-strip">
+          <div class="price-mini"><span>Fourniture seule</span><strong>Dès 5 000 FCFA / m²</strong></div>
+          <div class="price-mini"><span>Fourniture + Pose</span><strong>Dès 6 500 FCFA / m²</strong></div>
+        </div>
+      </div>
+      <div class="hero-art" style="padding:0;min-height:350px"><img src="images/pave-fleur-noir-gris.jpeg" alt="Pavés décoratifs motif floral noir et gris" style="width:100%;height:100%;min-height:350px;object-fit:cover;display:block"></div>
+    </div>
+  </section>
+
+  <section id="modeles">
+    <div class="container">
+      <div class="section-head"><h2>Nos 2 modèles de pavés</h2><p>Tarifs clairs au mètre carré, sans surprise.</p></div>
+      <div class="models">
+        <article class="model">
+          <div class="model-visual"><img src="images/pave-fleur-noir-gris.jpeg" alt="Pavé Fleur noir et gris posé au sol"></div>
+          <div class="model-body">
+            <h3>Pavé Fleur (Noir & Gris)</h3>
+            <p>Motif trèfle / floral décoratif combinant des éléments sombres et gris clair pour cours, terrasses et entrées.</p>
+            <div class="prices"><div>Fourniture seule<strong>5 000 FCFA / m²</strong></div><div>Avec pose<strong>6 500 FCFA / m²</strong></div></div>
+            <a class="btn choose" href="#devis" data-model="fleur">Choisir ce modèle</a>
+          </div>
+        </article>
+        <article class="model">
+          <div class="model-visual"><img src="images/pave-chevron-3d-chantier.jpeg" alt="Pavés Chevron 3D rouge, blanc et gris"></div>
+          <div class="model-body">
+            <h3>Pavé Chevron 3D (Rouge / Blanc / Gris)</h3>
+            <p>Assemblage géométrique en relief associant rouge brique, blanc et gris pour un rendu dynamique et structuré.</p>
+            <div class="prices"><div>Fourniture seule<strong>6 000 FCFA / m²</strong></div><div>Avec pose<strong>7 500 FCFA / m²</strong></div></div>
+            <a class="btn choose" href="#devis" data-model="chevron">Choisir ce modèle</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="realisations">
+    <div class="container">
+      <div class="section-head"><h2>Nos pavés en images</h2><p>Quelques exemples de motifs et d'assemblages disponibles chez Mosa.</p></div>
+      <div class="gallery">
+        <figure><img src="images/pave-fleur-noir-gris.jpeg" alt="Pose de pavés motif floral noir et gris"><figcaption>Motif floral — noir & gris</figcaption></figure>
+        <figure><img src="images/pave-fleur-rouge-blanc.jpeg" alt="Pavés floraux rouge brique et blanc"><figcaption>Motif floral — rouge & blanc</figcaption></figure>
+        <figure><img src="images/pave-chevron-3d-exemple.jpeg" alt="Motif géométrique de pavés chevron"><figcaption>Motif géométrique — chevron</figcaption></figure>
+        <figure><img src="images/pave-fleur-detail.jpeg" alt="Détail de pavé floral"><figcaption>Détail du motif floral</figcaption></figure>
+        <figure><img src="images/pave-chevron-3d-chantier.jpeg" alt="Pavés chevron rouge blanc gris en cours de pose"><figcaption>Chevron 3D — assemblage</figcaption></figure>
+        <figure><img src="images/pave-chevron-3d-detail.jpeg" alt="Détail de pavés chevron rouge et gris clair"><figcaption>Chevron 3D — détail</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" id="devis">
+    <div class="container">
+      <div class="section-head"><h2>Estimez votre commande en quelques secondes</h2><p>Choisissez votre modèle, entrez votre surface en m² et envoyez votre demande directement sur WhatsApp.</p></div>
+      <div class="quote-card">
+        <div class="form-grid">
+          <div><label for="model">Modèle de pavé</label>
+            <select id="model"><option value="fleur">Pavé Fleur (Noir & Gris)</option><option value="chevron">Pavé Chevron 3D (Rouge / Blanc / Gris)</option></select>
+          </div>
+          <div><label for="formula">Formule</label>
+            <select id="formula"><option value="solo">Fourniture seule</option><option value="pose">Fourniture + Pose</option></select>
+          </div>
+        </div>
+        <label for="surface">Surface (en m²)</label>
+        <input id="surface" type="number" min="1" step="0.1" placeholder="Ex. : 25" inputmode="decimal">
+        <label class="checkline"><input type="checkbox" id="margin" checked><span>Ajouter +5 % de marge de coupe (recommandé)</span></label>
+        <div class="summary" aria-live="polite">
+          <div class="summary-row"><span>Prix unitaire</span><strong id="unit">5 000 FCFA / m²</strong></div>
+          <div class="summary-row"><span>Surface à commander</span><strong id="area">—</strong></div>
+          <div class="summary-row total"><span>Estimation totale</span><strong id="total">—</strong></div>
+        </div>
+        <a class="btn orange" id="whatsapp" href="https://wa.me/221773024530" target="_blank" rel="noopener">Envoyer le devis sur WhatsApp</a>
+        <p class="note">Estimation indicative calculée sur la base de vos tarifs affichés. Le transport et les éventuels travaux préparatoires du terrain sont confirmés avec vous sur WhatsApp ou par appel.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Parlons de votre projet</h2>
+      <p>Atelier artisanal de pavés — fourniture seule ou fourniture avec pose sur mesure.</p>
+      <p><strong>Téléphone / WhatsApp : 77 302 45 30</strong></p>
+      <div class="actions" style="justify-content:center">
+        <a class="btn light" href="tel:+221773024530">Appeler directement</a>
+        <a class="btn orange" href="https://wa.me/221773024530?text=Bonjour%20Mosa%2C%20je%20souhaite%20des%20informations%20sur%20vos%20pav%C3%A9s.">Discuter sur WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container footer-row"><strong>Mosa — Vente & pose de pavés</strong><span>Contact : 77 302 45 30</span><span>© <span id="year"></span> Mosa. Tous droits réservés.</span></div></footer>
+
+<script>
+  const model = document.getElementById('model');
+  const formula = document.getElementById('formula');
+  const surface = document.getElementById('surface');
+  const margin = document.getElementById('margin');
+  const unit = document.getElementById('unit');
+  const area = document.getElementById('area');
+  const total = document.getElementById('total');
+  const whatsapp = document.getElementById('whatsapp');
+  const names = {fleur:'Pavé Fleur (Noir & Gris)', chevron:'Pavé Chevron 3D (Rouge / Blanc / Gris)'};
+  const money = n => new Intl.NumberFormat('fr-FR').format(Math.round(n)) + ' FCFA';
+  function update(){
+    const rate = model.value === 'fleur'
+      ? (formula.value === 'pose' ? 6500 : 5000)
+      : (formula.value === 'pose' ? 7500 : 6000);
+    const raw = Number(surface.value);
+    const valid = Number.isFinite(raw) && raw > 0;
+    const qty = valid ? raw * (margin.checked ? 1.05 : 1) : 0;
+    const roundedQty = Math.round(qty * 100) / 100;
+    const amount = qty * rate;
+    unit.textContent = money(rate) + ' / m²';
+    area.textContent = valid ? roundedQty.toLocaleString('fr-FR',{maximumFractionDigits:2}) + ' m²' : '—';
+    total.textContent = valid ? money(amount) : '—';
+    if(valid){
+      const formulaName = formula.value === 'pose' ? 'Fourniture + Pose' : 'Fourniture seule';
+      const marginText = margin.checked ? 'avec marge +5 %' : 'sans marge';
+      const message = `Bonjour Mosa, je souhaite un devis :\n\nModèle : ${names[model.value]}\nFormule : ${formulaName}\nSurface : ${raw} m² (${marginText})\nSurface à commander : ${roundedQty} m²\nTarif : ${money(rate)} / m²\nEstimation : ${money(amount)}\n\nMerci de me confirmer le transport et les éventuels travaux préparatoires.`;
+      whatsapp.href = 'https://wa.me/221773024530?text=' + encodeURIComponent(message);
+    } else {
+      whatsapp.href = 'https://wa.me/221773024530?text=' + encodeURIComponent('Bonjour Mosa, je souhaite obtenir un devis pour vos pavés.');
+    }
+  }
+  [model,formula,surface,margin].forEach(el=>el.addEventListener('input',update));
+  document.querySelectorAll('.choose').forEach(link=>link.addEventListener('click',()=>{model.value=link.dataset.model;update()}));
+  document.getElementById('year').textContent = new Date().getFullYear();
+  update();
+</script>
+</body>
+</html>
